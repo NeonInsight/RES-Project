@@ -70,8 +70,14 @@ for r in manifest['files']:
 
 home = (SITE/'index.html').read_text()
 findings = (SITE/'findings.html').read_text()
-for required in ['https://gofund.me/95781ab95','mailto:RESelfProject@outlook.com','No established model-level RES finding']:
+for required in ['mailto:RESelfProject@outlook.com','No established model-level RES finding']:
     if required not in home: errors.append(f'Home missing required content: {required}')
+for filename in ('index.html', 'support.html', 'santa.html'):
+    content = (SITE/filename).read_text()
+    if 'https://www.gofundme.com/f/help-make-ai-safer-support-the-res-research-project' not in content:
+        errors.append(f'{filename}: missing RES campaign destination')
+    if filename != 'santa.html' and 'href="santa.html"' not in content:
+        errors.append(f'{filename}: missing holiday challenge')
 marker = '<script type="application/ld+json">'
 schema_start = home.find(marker)
 schema_end = home.find('</script>', schema_start + len(marker)) if schema_start >= 0 else -1

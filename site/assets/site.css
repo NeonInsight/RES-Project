@@ -7,3 +7,32 @@
 @media(max-width:400px){.wrap{width:calc(100% - 28px)}.brand-name{max-width:115px}.actions{display:grid}.button{width:100%}.toc ol{columns:1}.hero h1{font-size:2.9rem}.question-panel{padding:1.3rem}.support-panel{padding:1.2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
 @media print{*{color:#111!important;background:#fff!important;box-shadow:none!important}.site-header,.site-footer,.skip,.toc,.page-tools,.actions{display:none}.wrap{width:100%;max-width:none}.hero,.section,.page-mast{padding:1rem 0}.reading-layout{display:block;padding:1rem 0}.reading-content{max-width:none}h1{font-size:26pt}h2,.reading-content h2{font-size:18pt;break-after:avoid}body{font-size:11pt;line-height:1.5}.table-wrap{overflow:visible;border-color:#aaa}th,td{font-size:9pt;min-width:0;padding:.5rem}tr{break-inside:avoid}a{text-decoration:underline}.hero-grid,.chapter-grid,.evidence-grid,.support-panel{display:block}}
+
+/* Secret Santa challenge */
+.holiday-hero{background:#123e36;color:#fff8e9;padding:clamp(2rem,5vw,4rem) 0;border-top:7px solid #ad3329}
+.holiday-grid{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:2rem}
+.holiday-hero h1 em{color:#c3efd9}
+.holiday-hero .eyebrow{color:#ffcf76}
+.holiday-hero a{color:#fff8e9}
+.holiday-hero a:focus-visible{outline-color:#ffcf76}
+.holiday-hero .button-primary{color:#123e36;background:#c3efd9;border-color:#c3efd9}
+.holiday-hero .button-primary:hover{background:#fff8e9}
+.holiday-hero .panel-note{color:#fff8e9}
+.gift-tags{display:flex;justify-content:center}
+.gift-tags span{padding:2rem 0 1rem;width:37%;background:#ad3329;text-align:center;clip-path:polygon(20% 0,80% 0,100% 16%,100% 100%,0 100%,0 16%);transform:rotate(-12deg);font:1rem var(--mono);text-transform:uppercase}
+.gift-tags span:before{content:"";display:block;margin:0 auto 1rem;background:#123e36;border:3px solid #ffcf76;border-radius:50%;width:1rem;height:1rem}
+.gift-tags span+span{background:#c3efd9;color:#123e36;transform:rotate(12deg)}
+.gift-tags b{display:block;font:italic bold clamp(2rem,5vw,4rem) var(--serif);text-transform:none}
+.holiday-section{padding:clamp(2rem,5vw,4rem) 0 2rem}
+.holiday-section>p{max-width:48rem}
+.rounds{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.rounds article,.answers{border:1px solid var(--line);padding:clamp(1rem,2.5vw,2rem);border-top:5px solid var(--accent);background:var(--surface);border-radius:4px}
+.rounds article+article{border-top-color:var(--deep)}
+.prompt{user-select:all;margin:0}
+.prompt strong{color:var(--accent)}
+.answers{margin:1.5rem 0;background:var(--soft);border-top:1px solid var(--line);padding:1.2rem}
+.answers summary{font-weight:650;cursor:pointer}
+.answers p{margin:1rem 0 0}
+.holiday .support-panel{margin-bottom:3rem}
+@media(max-width:760px){.gift-tags{display:none}.holiday-grid,.rounds{grid-template-columns:1fr}}
+@media print{.gift-tags{display:none}.holiday-grid,.rounds{display:block}.rounds article,.answers{break-inside:avoid}}
