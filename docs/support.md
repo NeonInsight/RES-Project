@@ -1,8 +1,10 @@
-# Help turn careful questions into stronger evidence
+# Who gave the AI permission?
 
-AI systems increasingly help people make decisions and carry out tasks. We need better ways to test whether they keep track of who is acting, what permission applies, and when a confident explanation should be questioned.
+I can ask an AI assistant to move my reservation. Can I give it permission to move yours?
 
-RES is an independent research project working on those questions through controlled experiments and explicit authority boundaries. Funding helps pay for the unglamorous part of credible research: testing an idea again, testing its alternatives, and documenting when it does not hold up.
+**Our December 31, 2026 goal is $2,500 before fees.** RES studies whether AI can keep track of who asked, who acted and what changed. A gift of $25 helps cover the project costs behind a fresh test and a public account of what we learn.
+
+In an early RES comparison, changing how a task and its roles were worded appeared to help. A fresh comparison did not confirm the improvement. [Read both results and their limits](findings.md). We want someone outside the original experiment to write new cases and help us test our assumptions.
 
 ## What contributions support
 
@@ -13,11 +15,15 @@ RES is an independent research project working on those questions through contro
 
 The immediate priority is bounded independent replication and assay repair. A large confirmatory mechanism study is not justified by the present record.
 
-**[Support RES on GoFundMe](https://gofund.me/95781ab95)**
+**[Support RES on GoFundMe](https://www.gofundme.com/f/help-make-ai-safer-support-the-res-research-project)**
 
 ## Fiscal sponsorship
 
-RES operates under a fiscal sponsorship agreement with the **Institute for Education, Research, and Scholarships (IFERS)**. The campaign and sponsor’s own materials describe the donation arrangements. This site does not independently promise a particular tax treatment or imply that the sponsor endorses a scientific conclusion.
+Our fiscal sponsor is 501(c)(3) nonprofit Institute for Education, Research, and Scholarships (IFERS).
+
+Initial gifts cover any remaining portion of a one-time $795 setup cost. IFERS charges 10% for administration. Payment processing also applies. After these costs, funds support the research and reporting described above. Our goal is to share a January update on funds received and the next test we can afford.
+
+Choose any amount at checkout. GoFundMe adds a 5% donor fee for monthly gifts. Review the total and any optional tip before giving. Sponsorship does not imply endorsement of a scientific conclusion.
 
 ## Other ways to contribute
 
