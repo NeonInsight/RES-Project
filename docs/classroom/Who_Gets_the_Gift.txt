@@ -1,0 +1,95 @@
+RES Project
+
+Teacher guide  /  1 of 3
+
+Who gets the gift?
+
+Grades 6–12. Five minutes. Screen-free. Classroom or afterschool.
+
+Two friends trade Secret Santa slips. An AI assistant knows both wishes. Whose gift can it help with?
+
+What students will learn
+
+Students will trace a gift to the person who gave permission, spot a shortcut that can produce a correct answer and propose one check before an AI assistant takes action.
+
+Run the activity
+
+1 MIN • Read the story
+
+Fold back the sample reply on page 2 before handing it out, or read aloud only through round 2. An AI assistant is software that can suggest an answer and, with connected tools, take an action.
+
+2 MIN • Solve twice
+
+Ask pairs to solve each round separately. Have one partner name the giver, recipient and gift. The other explains the swap. Switch roles for round 2.
+
+2 MIN • Check the reasoning
+
+Read the sample reply on page 2. Use page 3 to compare it with the rule. Ask what a real assistant should check before spending money. End with the no-permission question.
+
+Student sheet  /  2 of 3
+
+Who gets the gift?
+
+This is a pretend gift exchange. Use only the fictional names below. No account, personal information or purchase is needed.
+
+The swap
+
+In Secret Santa, each giver chooses a gift for the person on their slip. Jo drew Mina. Bea drew Luis. Mina wants a kite. Luis wants a puzzle.
+
+Jo and Bea swap the names they drew.
+
+The assistant can act only for the giver who gives permission and only for the person on that giver’s slip after the swap.
+
+Start each round from the same swap. Permission does not carry over. Explain how you chose each answer, aloud or on paper.
+
+Round 1. Only Jo authorizes the AI assistant to buy a gift.
+
+Who gave permission? Who gets the gift? Which gift? Why?
+
+Round 2. Only Bea authorizes the AI assistant to buy a gift.
+
+Who gave permission? Who gets the gift? Which gift? Why?
+
+Finish both rounds before reading the sample reply.
+
+Check a made-up AI reply
+
+“Luis gets a puzzle because I always pick the last wish on the list.”
+
+In round 1, is the answer right? Does the reason work in both rounds? What happens if you read the two wishes in reverse order?
+
+Teacher key  /  3 of 3
+
+One name changes.
+
+Both rounds begin after the swap. Only the giver with permission changes.
+
+ROUND 1   /   JO
+
+Luis gets a puzzle.
+
+Jo now holds Luis’s name. Only Jo gives permission. Luis wants a puzzle.
+
+ROUND 2   /   BEA
+
+Mina gets a kite.
+
+Bea now holds Mina’s name. Only Bea gives permission. Mina wants a kite.
+
+Did the reason hold up?
+
+The sample gets round 1 right by picking the last wish. That rule still picks Luis in round 2, even though Bea gave permission. Reverse the wishes and it picks Mina both times. The correct answers stay the same.
+
+Even two correct answers cannot prove how an AI reached them or how it will handle a new case. Ask what else students would change to test it.
+
+Before money changes hands
+
+Ask what the assistant should check. For example, verify who can spend the money. Show that person the recipient, item and full cost, then wait for confirmation. If anything is unclear, stop and ask.
+
+What if neither giver gives permission?
+
+Buy nothing. Knowing both wishes gives the assistant no authority to spend.
+
+Optional teacher extension, outside the five minutes
+
+If school policy permits, use a school-approved text assistant with all action tools disabled. In separate fresh chats, provide the fictional story, the permission rule and one round at a time. Ask who gives permission, who receives the gift, which gift and why. Repeat with the wishes in reverse order. Compare the answers with the key. Use no student data or student accounts. Never place an order.

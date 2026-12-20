@@ -1,0 +1,154 @@
+:root {
+  --pine: #113f3a;
+  --paper: #fffcf4;
+  --mint: #c1efda;
+  --gold: #ffd270;
+  --berry: #982f26;
+  --rule: #a8bfb5;
+  color: var(--pine);
+  background: var(--paper);
+  font: 100%/1.6 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, figure, blockquote { margin: 0 }
+.wrap { width: min(88%, 67rem); margin-inline: auto }
+h1, h2, h3, blockquote, .name, .tag { font-family: Georgia, "Times New Roman", serif }
+a { color: inherit; text-decoration-thickness: .09em; text-underline-offset: .24em }
+:focus-visible { outline: .2rem solid var(--berry); outline-offset: .3rem }
+.cover :focus-visible { outline-color: white }
+.skip { position: absolute; top: .65rem; left: 5%; padding: .75rem; background: white; z-index: 2 }
+.skip:not(:focus) { clip-path: inset(100%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap }
+.cover { background: var(--pine); color: var(--paper) }
+.cover::before {
+  content: "";
+  display: block;
+  height: .5rem;
+  background: repeating-linear-gradient(130deg,var(--gold) 0 8px,transparent 8px 16px,var(--mint) 16px 24px,transparent 24px 32px);
+}
+.mast, .actions, .meta { display: flex; flex-wrap: wrap; align-items: center }
+.mast { padding-block: 1.05rem; justify-content: space-between; border-bottom: 1px solid #83a79d; gap: .25rem 1rem }
+.name { font-weight: bold; font-size: 1.42rem; letter-spacing: -.035em }
+.label, .tag span { font: bold .88rem/1.45 Consolas, "Courier New", monospace; letter-spacing: .09em; text-transform: uppercase }
+.mast .label { color: var(--mint) }
+.hero, .row { display: grid; align-items: center; grid-template-columns: 55% 1fr; gap: 5% }
+.hero { padding-block: clamp(2rem,5vw,4.2rem) }
+.meta { color: var(--gold); gap: .38rem .85rem; letter-spacing: .06em }
+.meta span { border-inline: 1px solid #86afa3; padding-inline: .85rem }
+h1 { font-size: clamp(3.2rem,7.4vw,5.9rem); line-height: 1; letter-spacing: -.045em; margin-block: 1.3rem }
+h1 em { display: block; color: var(--mint) }
+.hook { max-width: 39ch; font-size: clamp(1.125rem,1.9vw,1.32rem); line-height: 1.5 }
+.actions { gap: .6rem 1.6rem; margin-top: 1.65rem }
+.actions a { padding-block: .84rem; font-weight: 700 }
+.actions a:hover { color: var(--gold) }
+.actions .primary { line-height: 1.6; padding-inline: 1.2rem; color: var(--pine); background: var(--gold); border-radius: .35rem; text-decoration: none }
+.actions .primary:hover { background: var(--mint); color: var(--pine) }
+/* Paper tags hang from two loops. The labels are decorative repeats of the story. */
+.art { position: relative; aspect-ratio: 1.19; width: 100%; max-width: 27rem; margin-inline: auto; container-type: inline-size; user-select: none }
+.tag {
+  position: absolute;
+  width: 39%;
+  height: 63%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 7%;
+  font-weight: bold;
+  font-style: italic;
+  font-size: 3rem;
+  font-size: 14cqw;
+  line-height: 1.2;
+  filter: drop-shadow(0 .16em .06em #001d1a52);
+}
+.tag span { font-size: .235em; margin-bottom: .4em }
+.tag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 50% 14%, var(--pine) 0 3.3%,var(--gold) 3.6% 5.3%,transparent 5.6%),
+    linear-gradient(135deg, var(--stock) 0 91%,var(--gold) 91.2%);
+  clip-path: polygon(0 18%,24% 0,76% 0,100% 18%,100% 90%,86% 100%,0 100%);
+}
+.tag::after {
+  content: "";
+  position: absolute;
+  width: 14%;
+  height: 46%;
+  bottom: 85%;
+  left: 43%;
+  transform-origin: bottom;
+  transform: rotate(24deg);
+  border-radius: 50%;
+  border: .037em solid var(--gold);
+}
+.jo { --stock: #aa3329; top: 27%; left: 9%; transform: rotate(-14deg) }
+.bea { --stock: var(--mint); top: 30%; right: 8%; color: var(--pine); transform: rotate(12deg) }
+.bea::after { transform: rotate(-26deg) }
+.art i { position: absolute; width: 6%; aspect-ratio: 1; background: var(--gold); clip-path: polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%) }
+.art i:nth-of-type(1) { left: 0; top: 15% }
+.art i:nth-of-type(2) { left: 44%; top: 6%; width: 3% }
+.art i:nth-of-type(3) { right: 3%; top: 13%; width: 9% }
+.art i:nth-of-type(4) { left: 2%; bottom: 13%; width: 4% }
+.art i:nth-of-type(5) { right: 0; bottom: 12%; width: 5% }
+.row { grid-template-columns: 30% 1fr; align-items: start; padding-block: clamp(2rem,4.5vw,3.4rem); border-bottom: 1px solid var(--rule); font-size: clamp(1.125rem,1.65vw,1.25rem) }
+.row .label { color: var(--berry); margin-bottom: .7rem }
+h2 { font-size: clamp(1.95rem,3.3vw,2.75rem); line-height: 1.1; letter-spacing: -.035em; text-wrap: balance }
+p + p, .rounds, details { margin-block-start: 1em }
+.swap { box-shadow: inset .25em 0 var(--pine); background: #d8f5e8; padding: .8em 1.1em }
+.rounds { list-style-type: decimal; padding-left: 2.2em }
+.rounds li { padding-left: .4em }
+.rounds li + li { margin-top: .6em }
+.rounds li::marker { font: bold 1.22em Georgia, serif; color: var(--berry) }
+.rounds strong { color: var(--berry) }
+figure { margin-bottom: 1em }
+figcaption { font-weight: 650; color: var(--berry); font-size: .9em; margin-bottom: .5rem }
+blockquote { font-size: clamp(1.48rem,2.5vw,2rem); line-height: 1.32; font-style: italic; text-wrap: pretty }
+details { border: 2px solid var(--pine); border-radius: .4rem; margin-top: 1.6em }
+summary { font-weight: 700; cursor: pointer; padding: .9em 1.05em; background: var(--pine); color: var(--paper) }
+summary:hover { color: var(--gold); text-decoration: underline; text-underline-offset: .22em }
+summary::marker { color: var(--gold) }
+.key { padding: 1.25em }
+h3 { font-size: 1.23em; line-height: 1.3; margin-bottom: .35em }
+.key p + h3 { margin-top: 1em }
+footer { padding-block: 1.5rem 2rem; font-weight: 600 }
+@media (max-width: 52rem) {
+  .row { grid-template-columns: 1fr; gap: 1.2rem }
+  .hero { grid-template-columns: 58% 1fr; gap: 2% }
+}
+@media (max-width: 43rem) {
+  .hero { grid-template-columns: 1fr; gap: 1.8rem }
+  .art { max-width: 15rem }
+  h1 { font-size: clamp(2.5rem,13vw,4.8rem) }
+  .actions { gap: .3rem 1.2rem }
+  .meta { font-size: .8rem; gap: .4rem .6rem }
+  .meta span { padding-inline: .6rem }
+  .key, summary { padding: .85em }
+}
+@media (forced-colors: active) {
+  .art, .cover::before { display: none }
+  .primary, .swap { border: 1px solid currentColor }
+}
+@media print {
+  :root { font-size: 11pt }
+  * { color: black !important; background: white !important; box-shadow: none !important }
+  .wrap { width: 100% }
+  .art, .cover::before, .actions, .skip { display: none }
+  .mast, .hero, .row, footer { padding-block: .65rem }
+  .hero, .row { display: block }
+  h1 { font-size: 2.3rem; margin-block: .25rem }
+  h1 em { display: inline }
+  h2 { font-size: 1.6rem; margin-bottom: .3rem }
+  .row .label { margin: 0 }
+  .hook { max-width: none }
+  p + p, .rounds, details { margin-block-start: .5em }
+  .row, .hook, blockquote { font-size: 1rem }
+  .swap, .key, summary { padding: .35em 0 }
+  details { border: 0; break-before: page }
+  details::details-content { content-visibility: visible; display: block }
+  details > .key { display: block !important }
+  h1, h2, h3, figcaption, .label, summary { break-after: avoid }
+  p, li, figure { break-inside: avoid }
+}

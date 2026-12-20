@@ -80,6 +80,10 @@ fs.copyFileSync(path.join(root,'assets/site.css'),path.join(out,'assets/site.css
 for(const p of pages){fs.writeFileSync(path.join(out,p[0]+'.html'),docPage(...p));fs.copyFileSync(path.join(root,'docs',p[0]+'.md'),path.join(out,'downloads',p[0]+'.md'));}
 fs.writeFileSync(path.join(out,'index.html'),home());
 fs.writeFileSync(path.join(out,'santa.html'),santa());
+// Keep the school handout separate from campaign navigation and fundraising.
+for (const name of ['classroom.html', 'classroom.css', 'Who_Gets_the_Gift.pdf', 'Who_Gets_the_Gift.txt']) {
+  fs.copyFileSync(path.join(root, 'docs', 'classroom', name), path.join(out, name));
+}
 fs.writeFileSync(path.join(out,'404.html'),shell('Page not found','Return to the RES project and its research documentation.','404','<main id="main" class="wrap empty-page"><p class="eyebrow">RES / 404</p><h1>This page is not here.</h1><p>The project overview and research index can help you find the material you need.</p><div class="actions"><a class="button button-primary" href="/">Return home</a><a class="button" href="/resources.html">Research resources</a></div></main>').replace('href="assets/site.css"','href="/assets/site.css"').replace(/href="(index|research|findings|architecture|resources|support|methods|roadmap|glossary)\.html"/g,'href="/$1.html"'));
 fs.writeFileSync(path.join(out,'_headers'),'/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Content-Security-Policy: default-src \'none\'; style-src \'self\'; img-src \'self\' data:; font-src \'self\'; base-uri \'none\'; form-action \'none\'; frame-ancestors \'none\'\n');
 const origin=config.canonicalOrigin.replace(/\/$/,'');
@@ -88,4 +92,4 @@ if(origin)fs.writeFileSync(path.join(out,'sitemap.xml'),`<?xml version="1.0" enc
 const evidenceRoot=path.join(root,'evidence');
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);}
 for(const file of walk(evidenceRoot)){const rel=path.relative(evidenceRoot,file);const dest=path.join(out,'downloads/evidence',rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(file,dest);}
-console.log(`Built ${pages.length+3} HTML pages in site/. No model calls or network dependencies.`);
+console.log(`Built ${pages.length+4} HTML pages in site/. No model calls or network dependencies.`);
